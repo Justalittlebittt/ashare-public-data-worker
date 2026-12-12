@@ -1,0 +1,18 @@
+{
+  "schema": "ASHARE_PUBLIC_CANDIDATE_V1",
+  "source": "Tencent direct HTTP - independent candidate only",
+  "source_id": "DIRECT_TENCENT_CANDIDATE_NOT_ADMITTED",
+  "snapshot_sha256": "0a6af83dc503a5141a2fb36a290fabf00c2187b7c9f08658b057f5343f1d029e",
+  "capture_time_utc": "2026-12-12T03:04:56.313587+00:00",
+  "rows_per_index": {
+    "000300.SH": 471,
+    "000688.SH": 471
+  },
+  "requested_range": [
+    "2025-01-01",
+    "2026-12-11"
+  ],
+  "admitted_to_ai_core_evid": false,
+  "historical_point_in_time_verified": false,
+  "trading_authorized": false
+}
