@@ -1,0 +1,18 @@
+{
+  "schema": "ASHARE_PUBLIC_CANDIDATE_V1",
+  "source": "Eastmoney direct HTTP - independent candidate only",
+  "source_id": "DIRECT_EASTMONEY_CANDIDATE_NOT_ADMITTED",
+  "snapshot_sha256": "75ee64978405ffdfab5bea05449f0d07aa67e8fe70f92bfe3a31e6b7344e97c7",
+  "capture_time_utc": "2026-12-23T17:04:43.968571+00:00",
+  "rows_per_index": {
+    "000300.SH": 479,
+    "000688.SH": 479
+  },
+  "requested_range": [
+    "2025-01-01",
+    "2026-12-23"
+  ],
+  "admitted_to_ai_core_evid": false,
+  "historical_point_in_time_verified": false,
+  "trading_authorized": false
+}
