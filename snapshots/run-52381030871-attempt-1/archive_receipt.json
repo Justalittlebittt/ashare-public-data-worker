@@ -1,0 +1,13 @@
+{
+  "run_id": "52381030871",
+  "run_attempt": "1",
+  "source_sha256": "76c5ae5161cc741d3b3ae132b0cfa59a6d2d3a1be9ed04f8efee238793ee54bc",
+  "files_sha256": {
+    "candidate.csv": "76c5ae5161cc741d3b3ae132b0cfa59a6d2d3a1be9ed04f8efee238793ee54bc",
+    "candidate.csv.manifest.json": "1e9d62e647c1809ace59ef499800060310a9f768753f80ea72b83c36d6a72665",
+    "candidate_risk_diagnostic.json": "c337eda78bf8b336f7971e2fc0b8b0e379282cb6f7f829b96053e1da7d038295",
+    "candidate_forecast_registration.json": "e997a894b44399e2e2bc3f10bfc718f567c80ed4cef71ac5ab9ca8c4f64d9528"
+  },
+  "admitted": false,
+  "trading_authorized": false
+}
