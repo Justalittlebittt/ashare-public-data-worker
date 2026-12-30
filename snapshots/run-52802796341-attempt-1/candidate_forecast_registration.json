@@ -1,0 +1,29 @@
+{
+  "schema": "CANDIDATE_PROSPECTIVE_RISK_FORECAST_V1",
+  "snapshot_sha256": "1917d765f2f5db45fe12070d081cc02580459841279c0b779eab447cf0c7f228",
+  "captured_at_utc": "2026-12-30T17:29:46.045265+00:00",
+  "registered_at_utc": "2026-12-30T17:29:46.240964+00:00",
+  "forecast_asof_date": "2026-12-30",
+  "forecast_horizon_sessions": 20,
+  "model_specification": "RV20 persistence vs historical expanding RV20 mean; log close returns, annualized sqrt(252)",
+  "predictions": {
+    "000300.SH": {
+      "asof_date": "2026-12-30",
+      "target": "next_20_trading_sessions_realized_volatility",
+      "persistence_rv20": 0.08493336356293325,
+      "expanding_rv20_mean": 0.15962481577344045,
+      "future_target_available_at_registration": false
+    },
+    "000688.SH": {
+      "asof_date": "2026-12-30",
+      "target": "next_20_trading_sessions_realized_volatility",
+      "persistence_rv20": 0.265065719553742,
+      "expanding_rv20_mean": 0.36539847896022165,
+      "future_target_available_at_registration": false
+    }
+  },
+  "source_admitted": false,
+  "historical_pit_verified": false,
+  "forecast_validated": false,
+  "trading_authorized": false
+}
